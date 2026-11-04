@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/id_menuHome">
+
+    <fragment
+        android:id="@+id/id_menuHome"
+        android:name="com.example.vocomprar.HomeFragment" />
+    <fragment
+        android:id="@+id/id_menuLista"
+        android:name="com.example.vocomprar.ListaFragment" />
+    <fragment
+        android:id="@+id/id_menuOfertas"
+        android:name="com.example.vocomprar.OfertasFragment" />
+    <fragment
+        android:id="@+id/id_menuPerfil"
+        android:name="com.example.vocomprar.PerfilFragment" />
+</navigation>
