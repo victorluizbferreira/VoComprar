@@ -19,7 +19,7 @@
         android:id="@+id/id_menu"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:itemActiveIndicatorStyle="@null"
+        app:itemActiveIndicatorStyle="@style/IndicadorPequeno"
         app:itemIconTint="@null"
         app:labelVisibilityMode="labeled"
         app:menu="@menu/menu_navegacao" />

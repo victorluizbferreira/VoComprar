@@ -27,6 +27,9 @@ public class MainActivity extends AppCompatActivity {
         BottomNavigationView bottomNav = findViewById(R.id.id_menu);
         bottomNav.setItemIconTintList(null);
 
+        bottomNav.getMenu().findItem(R.id.id_menuOfertas).setVisible(false);
+        bottomNav.getMenu().findItem(R.id.id_menuPerfil).setVisible(false);
+
         NavigationUI.setupWithNavController(bottomNav, navController);
     }
 }

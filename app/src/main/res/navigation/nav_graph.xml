@@ -16,4 +16,12 @@
     <fragment
         android:id="@+id/id_menuPerfil"
         android:name="com.example.vocomprar.PerfilFragment" />
+    <fragment
+        android:id="@+id/gerenciadorListaFragment"
+        android:name="com.example.vocomprar.GerenciadorListaFragment">
+        <argument
+            android:name="listaId"
+            android:defaultValue="-1"
+            app:argType="integer" />
+    </fragment>
 </navigation>
