@@ -37,7 +37,7 @@ public interface ApiService {
     @GET("produtos/buscar")
     Call<List<ProdutoBusca>> buscarProdutos(@Query("nome") String nome);
 
-    // opcional: itens da lista (sem preço)
+
     @GET("listas/{listaId}/itens")
     Call<List<ItemListaResponse>> listarItens(@Path("listaId") int listaId);
 

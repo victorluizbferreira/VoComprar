@@ -60,7 +60,6 @@ public class ListaAdapter extends RecyclerView.Adapter<ListaAdapter.VH> {
             try {
                 texto += " - " + LocalDateTime.parse(lista.getDataCriacao()).format(formato);
             } catch (Exception ignored) {
-                // data em formato inesperado: mostra só o nome
             }
         }
         h.txt.setText(texto);

@@ -5,7 +5,7 @@ import java.util.List;
 public class ComparacaoService {
 
     public static class ItemSimples {
-        public final Double precoUnitario; // null se estiver em falta no mercado
+        public final Double precoUnitario;
         public final int quantidade;
 
         public ItemSimples(Double precoUnitario, int quantidade) {

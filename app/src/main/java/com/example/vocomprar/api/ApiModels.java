@@ -11,8 +11,8 @@ public class ApiModels {
         public int id;
         public String nome;
         public String endereco;
-        public String unidade; // a API não tem: fica null
-        public String logo;    // a API não tem: fica null
+        public String unidade;
+        public String logo;
 
         @Override
         public String toString() {
@@ -24,10 +24,10 @@ public class ApiModels {
         public int produtoId;
         @SerializedName("produtoNome")
         public String nome;
-        public String marca;   // a API não manda: null
-        public String imagem;  // a API não manda: null
+        public String marca;
+        public String imagem;
         public int quantidade;
-        public BigDecimal precoUnitario; // null = mercado não vende
+        public BigDecimal precoUnitario;
         public BigDecimal subtotal;
         public boolean disponivel;
     }
@@ -45,7 +45,7 @@ public class ApiModels {
         public String nome;
         public String marca;
         public String categoria;
-        public String imagem; // a API não tem: null
+        public String imagem;
 
         @Override
         public String toString() {

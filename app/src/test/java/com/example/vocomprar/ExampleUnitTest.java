@@ -1,17 +1,22 @@
 package com.example.vocomprar;
 
 import org.junit.Test;
-
 import static org.junit.Assert.*;
 
-/**
- * Example local unit test, which will execute on the development machine (host).
- *
- * @see <a href="http://d.android.com/tools/testing">Testing documentation</a>
- */
+import com.example.vocomprar.api.ListaResponse;
+import com.example.vocomprar.api.RetrofitClient;
+
 public class ExampleUnitTest {
+
     @Test
-    public void addition_isCorrect() {
-        assertEquals(4, 2 + 2);
+    public void verificarInstanciaRetrofit() {
+        assertNotNull("A instância do ApiService não deve ser nula", RetrofitClient.getApi());
+    }
+
+    @Test
+    public void verificarCamposListaResponse() {
+        ListaResponse lista = new ListaResponse();
+        assertNull(lista.getId());
+        assertNull(lista.getNome());
     }
 }

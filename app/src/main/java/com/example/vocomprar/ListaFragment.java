@@ -30,7 +30,8 @@ import retrofit2.Response;
 
 public class ListaFragment extends Fragment {
 
-    private static final int USUARIO_ID = 1; // fixo por enquanto (sem login)
+    private static final int USUARIO_ID = 1;
+
 
     private final List<ListaResponse> listas = new ArrayList<>();
     private ListaAdapter adapter;
@@ -128,7 +129,7 @@ public class ListaFragment extends Fragment {
                 if (!isAdded()) return;
                 if (response.isSuccessful() && response.body() != null) {
                     List<ListaResponse> todas = new ArrayList<>(response.body());
-                    todas.sort((a, b) -> b.getId() - a.getId()); // mais nova primeiro
+                    todas.sort((a, b) -> b.getId() - a.getId());
 
                     listas.clear();
                     listas.addAll(todas);

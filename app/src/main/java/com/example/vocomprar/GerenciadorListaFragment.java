@@ -44,7 +44,7 @@ public class GerenciadorListaFragment extends Fragment {
 
     private static final int USUARIO_ID = 1; // fixo por enquanto (sem login)
 
-    private int listaId = -1;   // -1 = lista nova (será criada ao abrir)
+    private int listaId = -1;
     private int mercadoId = -1;
 
     private ApiService api;
@@ -156,7 +156,7 @@ public class GerenciadorListaFragment extends Fragment {
                         @Override
                         public void onItemSelected(AdapterView<?> parent, View v, int position, long id) {
                             mercadoId = mercados.get(position).id;
-                            recarregar(); // <--- DISPARA A COMPARAÇÃO E BUSCA OS ITENS DO MERCADO SELECIONADO
+                            recarregar();
                         }
                         @Override
                         public void onNothingSelected(AdapterView<?> parent) { }
@@ -176,7 +176,7 @@ public class GerenciadorListaFragment extends Fragment {
 
 
     private void recarregar() {
-        if (listaId == -1 || mercadoId == -1) return; // espera os dois ficarem prontos
+        if (listaId == -1 || mercadoId == -1) return;
 
         api.comparar(listaId, mercadoId).enqueue(new Callback<ComparacaoResponse>() {
             @Override
